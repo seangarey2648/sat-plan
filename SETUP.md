@@ -2,7 +2,7 @@
 
 ## 1. Put the app on your iPhone
 
-1. Open **Safari** (it has to be Safari) and go to your app's link: `https://YOUR-USERNAME.github.io/sat-plan/`
+1. Open **Safari** (it has to be Safari) and go to your app's link: `https://seangarey2648.github.io/sat-plan/`
 2. Tap the **Share** button.
 3. Tap **Add to Home Screen**, then **Add**.
 4. Close Safari. Open the new **SAT** icon on your home screen.
