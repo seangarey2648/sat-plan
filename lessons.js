@@ -1,0 +1,192 @@
+// Lessons: the rules behind each tested skill, taught before practice and retaught when you struggle.
+// Each rule: t title, r the rule, ex worked examples [sentence, verdict], trap what the test does to catch you, tip a fast check.
+window.LESSONS = {
+'Boundaries': { intro: 'Boundaries questions ask what punctuation goes between two pieces of a sentence. About a third of the grammar questions are boundaries, so these rules pay off the most.', rules: [
+  { t: 'Joining two full sentences', r: 'A full sentence has a subject and a verb and can stand alone. To join two of them you need a period, a semicolon, or a comma plus a FANBOYS word (for, and, nor, but, or, yet, so). A comma alone is a comma splice. No mark at all is a run-on.',
+    ex: [['The lab closed. The data survived.', 'Right: period.'], ['The lab closed; the data survived.', 'Right: semicolon.'], ['The lab closed, but the data survived.', 'Right: comma plus "but."'], ['The lab closed, the data survived.', 'Wrong: comma splice.']],
+    trap: 'The comma splice is the most common wrong answer in the whole category. It sounds fine because you pause there when you speak.', tip: 'Cover the left side and read the right side alone. If both sides stand alone, a comma by itself is wrong.' },
+  { t: 'However, therefore, for example', r: 'Words like however, therefore, moreover, thus, for example and in fact are not joining words. When one starts a new full sentence, the mark before it has to be a period or a semicolon. A comma goes after it.',
+    ex: [['The test was hard; however, most students finished.', 'Right.'], ['The test was hard, however, most students finished.', 'Wrong: comma splice with "however" in the middle.'], ['Most students, however, finished.', 'Right: here "however" interrupts one sentence, so commas on both sides are fine.']],
+    trap: 'The test puts commas on both sides of "however" between two full sentences. It looks balanced, but it is still a splice.', tip: 'Check whether "however" sits between two full sentences or inside one.' },
+  { t: 'The colon', r: 'A colon must follow a complete sentence. What comes after it explains, lists or gives an example of what the sentence set up. It can be a single word, a list or a full sentence.',
+    ex: [['She had one goal: a perfect score.', 'Right: a full sentence, then what it promised.'], ['Her goals were: speed and accuracy.', 'Wrong: "Her goals were" is not a complete sentence.']],
+    trap: 'A colon after a verb, or after "such as" or "including." The part before the colon has to work as a full sentence on its own.', tip: 'Put a period where the colon is. If the first half stands alone, a colon can work.' },
+  { t: 'Extra information comes in matching pairs', r: 'Information you could delete without breaking the sentence is set off by a matching pair: two commas, two dashes or two parentheses. Whatever mark opens the interruption has to close it.',
+    ex: [['The bridge, built in 1931, still carries traffic.', 'Right: comma pair.'], ['The bridge, built in 1931 still carries traffic.', 'Wrong: opened and never closed.'], ['The bridge, built in 1931\u2014still carries traffic.', 'Wrong: comma opens, dash closes.']],
+    trap: 'The question gives you the opening mark far back in the sentence and asks only about the closing one.', tip: 'Scan left of the blank for an opening comma or dash, then match it.' },
+  { t: 'Essential or extra', r: 'If a name or phrase is needed to know which one you mean, it is essential and gets no commas. If the sentence already identifies the thing, the extra detail gets a comma pair. Titles right before a name ("novelist Toni Morrison") take no comma.',
+    ex: [['The novelist Ines Marquez drafted her books by hand.', 'Right: essential, since "the novelist" alone does not say which one.'], ['My only brother, Theo, is studying for the SAT.', 'Right: "only brother" already identifies him, so the name is extra.']],
+    trap: 'A single comma between a title and a name, as in "chemist, Marie Curie discovered..." That splits the subject from its verb.', tip: 'Delete the phrase. If the sentence still says which one, use commas. If it does not, use none.' },
+  { t: 'Places where no punctuation goes', r: 'No punctuation goes between a subject and its verb, a verb and its object, a preposition and its object, or before a "that" clause that is an object. When one subject has two verbs joined by "and," no comma goes before the "and."',
+    ex: [['The tallest of the old redwoods is 1,200 years old.', 'Right: no comma, even though the subject is long.'], ['She measured the beam and recorded the data.', 'Right: one subject, two verbs, no comma.'], ['She measured the beam, and recorded the data.', 'Wrong: comma before a verb with no subject of its own.']],
+    trap: 'Long subjects. The test makes the subject so long that you want to breathe before the verb.', tip: 'Find the subject and the verb first. Nothing goes between them unless it is a matching pair.' },
+  { t: 'Question or statement', r: 'A direct question ends with a question mark: "Do octopuses dream?" A sentence that reports a question is a statement and ends with a period: "Scientists asked whether octopuses dream." Words like whether, if, why and how inside a statement do not make it a question.',
+    ex: [['Researchers wondered why the ice was melting.', 'Right: a statement about a question.'], ['Researchers wondered why the ice was melting?', 'Wrong: it is not asking anything.'], ['Why was the ice melting? Researchers had three theories.', 'Right: a direct question.']],
+    trap: 'Verbs like asked, wondered and questioned pull you toward a question mark. Recent tests use this a lot.', tip: 'Ask whether the sentence itself is asking you something. If it is not, end it with a period.' },
+  { t: 'Introductory pieces', r: 'A dependent opener (although, because, when, after, if) or a long introductory phrase is followed by a comma, then the main sentence. A semicolon or period there would leave the opener as a fragment.',
+    ex: [['Although the trial failed, the team kept the data.', 'Right.'], ['Although the trial failed; the team kept the data.', 'Wrong: a semicolon needs full sentences on both sides.']],
+    trap: 'A semicolon after a long opener. It looks formal, but the opener cannot stand alone.', tip: 'A word like although or because at the start means a comma later, not a semicolon.' }
+]},
+'Form and structure': { intro: 'Form and structure is about the forms of words: verbs that agree with their subjects, the right tense, a real main verb, parallel lists and plural or possessive nouns.', rules: [
+  { t: 'Find the real subject', r: 'A verb agrees with its subject, not with the noun closest to it. Cross out prepositional phrases (of the letters, in the box, from the satellites) and extra phrases in commas. What is left is the subject.',
+    ex: [['The collection of letters is in a vault.', 'Right: the subject is "collection."'], ['The herd of elephants, along with its calves, moves at dusk.', 'Right: "along with" does not make a compound subject. Only "and" does.']],
+    trap: 'A plural noun sits right next to the blank, inside an "of" phrase.', tip: 'Say just the subject and verb out loud: "The collection is."' },
+  { t: 'Singular words that look plural', r: 'Each, every, either, neither, one and anyone are singular. "The number of" is singular, but "a number of" is plural. Group nouns (team, committee, collection, herd) are singular. A clause used as a subject ("What surprised them most") is singular. With "neither...nor" and "either...or," the verb matches the nearer subject.',
+    ex: [['Each of the proposals includes a budget.', 'Right.'], ['The number of species has risen.', 'Right.'], ['Neither the author nor her coauthors have commented.', 'Right: "coauthors" is nearer.']],
+    trap: '"Each of the twelve proposals" puts a plural right before the verb.', tip: 'If the subject is "each" or "one," the verb ends in s (includes, has, is).' },
+  { t: 'Tense follows the clues', r: 'Look for time clues: dates, "last summer," "since 2011," "next month," and the tense of the other verbs. Use the past perfect (had done) for an action finished before another past action. Use the present perfect (has done) for something that started in the past and still connects to now.',
+    ex: [['By the time the vaccine arrived, the virus had spread.', 'Right: the spreading came first.'], ['Since 2011, scientists have tracked the comet.', 'Right: "since" links past to now.']],
+    trap: 'A choice in a tense that sounds fine on its own but clashes with a date at the end of the sentence.', tip: 'Always read the whole sentence before choosing a tense.' },
+  { t: 'Every sentence needs a main verb', r: 'A sentence needs at least one finite verb, one that could follow "he" or "it." Forms ending in -ing ("introducing"), "to" forms ("to introduce") and "having introduced" are not main verbs. A "which" or "who" clause also needs its own finite verb.',
+    ex: [['Hoping to cut waste, the cafeteria introduced smaller plates.', 'Right: "introduced" is the main verb.'], ['Hoping to cut waste, the cafeteria introducing smaller plates.', 'Wrong: no main verb.'], ['The road, which stretched 40,000 km, linked the empire.', 'Right: "stretched" is the verb of the which clause.']],
+    trap: 'A long opener makes the -ing choice sound fluent.', tip: 'Ask what the subject does. If there is no real verb for it, the sentence is a fragment.' },
+  { t: 'Parallel lists', r: 'Items in a list or pair take the same form: all base verbs, all -ing words, or all nouns. Pairs like "not only...but also" and "both...and" are parallel too.',
+    ex: [['to write code, analyze data, and present results', 'Right: three base verbs.'], ['to write code, analyzing data, and present results', 'Wrong: one item breaks the pattern.']],
+    trap: 'A noun form ("data analysis") in a list of verbs.', tip: 'Read the first item, then the blank. They should sound the same.' },
+  { t: 'Plural or possessive', r: 'A plain plural has no apostrophe (labs). Singular possessive: apostrophe s (the lab\u2019s results). Plural possessive: s apostrophe (two labs\u2019 results). An irregular plural takes apostrophe s (children\u2019s). Check what the noun owns and how many owners there are.',
+    ex: [['The two laboratories\u2019 findings conflicted.', 'Right: two owners.'], ['The laboratory\u2019s findings conflicted.', 'Right if one lab.'], ['The laboratories findings conflicted.', 'Wrong: ownership is missing.']],
+    trap: 'Both an apostrophe and the number of owners are tested in the same four choices.', tip: 'First ask whether it owns something, then whether there is one owner or more.' }
+]},
+'Pronouns and possessives': { intro: 'Pronoun questions check that a pronoun matches the noun it stands for, and that its, it\u2019s, their, they\u2019re and there are used correctly.', rules: [
+  { t: 'Its or it\u2019s, their or they\u2019re', r: 'It\u2019s always means "it is" or "it has." Its is the possessive. They\u2019re means "they are." Their is the possessive. There is a place or "there is." Its\u2019 is never a word.',
+    ex: [['The bakery changed its hours.', 'Right: possessive.'], ['It\u2019s been a long winter.', 'Right: "it has."']],
+    trap: 'People write it\u2019s for the possessive because other possessives use apostrophes. Pronouns do not.', tip: 'Expand it to "it is." If that sounds wrong, use its.' },
+  { t: 'Match the pronoun to its noun', r: 'A singular noun takes it or its. A plural noun takes they or their. On the SAT, group nouns (company, committee, team, museum) and words like "each" are singular.',
+    ex: [['The committee announced its decision.', 'Right.'], ['Each of the teams must submit its design.', 'Right: "each" is singular.'], ['The octopuses changed their color.', 'Right: plural.']],
+    trap: '"Their" for a group noun sounds normal in speech, so the test uses it as bait.', tip: 'Find the noun the pronoun points back to, then count it.' },
+  { t: 'Possessive nouns', r: 'One owner: \u2019s (a butterfly\u2019s wings). More than one owner ending in s: s\u2019 (the butterflies\u2019 wings). Use the context words (a, the two, several) to count the owners.',
+    ex: [['A butterfly\u2019s wings are covered in scales.', 'Right: "a" means one.'], ['The society\u2019s annual meeting is in Denver.', 'Right: one society.']],
+    trap: 'A plain plural with no apostrophe, placed where ownership is needed.', tip: 'Look for "a" or "the two" right before the noun to count the owners.' }
+]},
+'Modifiers': { intro: 'Modifier questions give an opening phrase and four ways to finish the sentence. The right one puts the thing being described right after the comma.', rules: [
+  { t: 'The doer comes right after the comma', r: 'An opening phrase like "Built in 1923," "After studying the fossil," or "A former journalist," describes whatever noun comes right after the comma. Ask who or what did the action, then make sure that noun comes first.',
+    ex: [['After studying the fossil, the paleontologist named it.', 'Right: the paleontologist studied it.'], ['After studying the fossil, it was named a new species.', 'Wrong: "it" did not study anything.']],
+    trap: 'The answer that sounds most natural often puts the wrong noun first.', tip: 'Before reading the choices, say who the opener describes. Then pick the choice that starts with that noun.' },
+  { t: 'The possessive trap', r: 'The person\u2019s name can appear in a choice without being the subject. In "Mara Lindqvist\u2019s novels are known...," the subject is "novels," not Mara.',
+    ex: [['A former journalist, Mara Lindqvist writes war novels.', 'Right.'], ['A former journalist, Mara Lindqvist\u2019s novels are vivid.', 'Wrong: novels were never journalists.']],
+    trap: 'This is the hardest modifier trap, because the right name is sitting right after the comma.', tip: 'If the word after the comma has \u2019s, the subject is the next noun.' },
+  { t: 'Compare like with like', r: 'An opener like "Unlike most frogs," or "Like its neighbors," compares two things of the same type. The noun after the comma must be the same kind of thing.',
+    ex: [['Unlike most frogs, the coqui frog lays eggs on land.', 'Right: frog to frog.'], ['Unlike most frogs, the coqui frog\u2019s eggs are laid on land.', 'Wrong: frogs compared to eggs.']],
+    trap: 'A choice that compares a thing to a part of another thing.', tip: 'Name both sides of the comparison and check that they are the same kind of thing.' }
+]},
+'Words in context': { intro: 'Words in context asks for the word that fits the logic of the passage. The answer is proven by clues in the text, not by which word sounds smartest.', rules: [
+  { t: 'Predict before you look', r: 'Cover the choices. Find the clue in the passage that defines the blank, often after a colon or in the next sentence, and put your own simple word in the blank. Then pick the choice closest to your word.',
+    ex: [['The speech was notably ______: four minutes, no questions.', 'Your word: "short." Answer: brief.']],
+    trap: 'A word that would describe the topic in general (eloquent, for a speech) but is not what the clue proves.', tip: 'If you cannot point to the words that prove your choice, it is a guess.' },
+  { t: 'Signal words flip or keep the meaning', r: 'But, although, yet, despite, rather than and far from flip the meaning, so the blank is the opposite of the clue. Colons, semicolons, "and," "in fact" and "indeed" keep it, so the blank matches the clue.',
+    ex: [['Although her early poems were ______, her later work is spare.', 'Flip: the blank is the opposite of spare, so florid.'], ['Far from being ______, the idea drew on decades of data.', 'Flip: the opposite of well supported, so unfounded.']],
+    trap: 'The opposite word, placed to catch anyone who missed the signal.', tip: 'Circle the signal word before you predict.' },
+  { t: 'Precise, not just related', r: '"Most logical and precise" means the word fits the exact situation. Several choices may fit the topic, but only one fits what the sentence says happened.',
+    ex: [['The new evidence did not overturn the theory, but it did ______ it: the effect appears only in cold climates.', 'The theory got narrower, so refine. "Confirm" misses the change.']],
+    trap: 'A choice that is true in real life but is not what the text shows.', tip: 'Ask which word the passage proves, not which one could be true.' }
+]},
+'Text structure and purpose': { intro: 'These questions ask what a text or a sentence does: its purpose, its structure, or the job of one sentence.', rules: [
+  { t: 'Purpose covers the whole text', r: 'The main purpose answer has to fit every sentence, not just the most interesting one. Verbs in the choices matter: describe, argue, explain, compare, criticize. Pick the one that matches the tone.',
+    ex: [['A text that corrects a myth about bats and then explains echolocation.', 'Purpose: correct a misconception and explain. Not "compare night vision," which is just one detail.']],
+    trap: 'A choice built from one detail of the text, or with a verb that is too strong, like "argue" for a neutral text.', tip: 'Summarize the text in 6 words before reading the choices.' },
+  { t: 'Function of one sentence', r: 'Ask what the sentence does for the sentence before it: introduce, give an example, contrast, explain a cause, give a result, or qualify a claim. Signal words like however, for example and as a result tell you.',
+    ex: [['"Most comets have tails. Comet Ira has none."', 'The second sentence introduces an exception.']],
+    trap: 'A choice that describes what the sentence says instead of what it does.', tip: 'Fill in "This sentence ______ the previous one."' },
+  { t: 'Structure is the order of moves', r: 'For overall structure, list the moves in order, such as claim, then evidence against it, then a new explanation. The right choice has all the moves in the same order.',
+    ex: [['Old view, new evidence, revised explanation.', 'Choices that say the evidence "confirms" the old view get the middle move wrong.']],
+    trap: 'A choice that gets two of the three moves right.', tip: 'Check every part of a structure choice, not just the start.' }
+]},
+'Cross text': { intro: 'Cross text questions give two short texts and ask how they relate or how one author would respond to the other.', rules: [
+  { t: 'Name each claim first', r: 'Before reading the choices, say each text\u2019s main claim in a few words. Then name the relationship: agrees, disagrees, adds a limit, gives a cause the other missed, or offers evidence against it.',
+    ex: [['Text 1: wolves caused the regrowth. Text 2: wolves were one cause among several.', 'Relationship: Text 2 qualifies Text 1. It does not reject it.']],
+    trap: 'A choice that is too strong. "Rejects completely" when the author actually "grants" part of the point.', tip: 'Look for concession words in Text 2: agrees, grants, acknowledges. They rule out total disagreement.' },
+  { t: 'Respond using only what the text says', r: '"How would the author of Text 2 respond" must be answered from Text 2\u2019s own reasoning. Do not add your own opinion or outside facts.',
+    ex: [['Text 2 shows that children say "goed."', 'So the author would say children apply rules, not just imitate.']],
+    trap: 'A reasonable sounding opinion that Text 2 never supports.', tip: 'Point to the sentence in Text 2 that backs your choice.' }
+]},
+'Central ideas and details': { intro: 'Central ideas questions ask for the main point. Detail questions ask what the text states directly.', rules: [
+  { t: 'Main idea covers it all', r: 'The main idea is the point the whole text builds to, often after a turn like "yet" or "however." It must include the turn and not leave out the ending.',
+    ex: [['Neighbors laughed at Mae\u2019s care, but hers was the only orchard to survive.', 'Main idea: her unusual care proved wise.']],
+    trap: 'A true detail offered as the main idea, or an absolute word (all, never, always) the text does not support.', tip: 'If a choice would still be true with the last sentence deleted, it is probably too narrow.' },
+  { t: 'Details are stated, not guessed', r: 'For "according to the text" questions, the answer is in the text almost word for word. Find the line before choosing.',
+    ex: [['Why would the seeds stay frozen if the power failed?', 'The text says because of the permafrost location.']],
+    trap: 'A choice that is true in the real world but not stated in the passage.', tip: 'Find the line first, then match it.' }
+]},
+'Command of evidence': { intro: 'Command of evidence asks which data or quote supports, weakens or illustrates a claim.', rules: [
+  { t: 'Match every part of the claim', r: 'Break the claim into its parts, for example "rose sharply" and "then dipped." The right evidence covers every part. A comparison ("more than," "most") needs numbers for both sides.',
+    ex: [['Claim: blue light produced the most growth.', 'Evidence needs blue compared with every other color, not just one value.']],
+    trap: 'A choice with an accurate number that proves only half the claim.', tip: 'Underline the claim\u2019s key words, then check that each one shows up in your choice.' },
+  { t: 'Support or weaken: read the question line', r: 'Support means the finding makes the claim more likely. Weaken means it makes another explanation more likely, for example the same result happening without the proposed cause.',
+    ex: [['Hypothesis: hurricanes made lizards bigger.', 'Weaken: lizards on an island without hurricanes grew just as much.']],
+    trap: 'Answering a weaken question with a choice that supports, or the other way around.', tip: 'Write S or W next to the question before reading the choices.' }
+]},
+'Inferences': { intro: 'Inference questions ask for the most logical completion of a text. The answer follows from the text, with no outside knowledge.', rules: [
+  { t: 'Only what must follow', r: 'Pick the choice the text forces you to accept. Eliminate choices that contradict a sentence, go further than the text, or need facts the text never gave.',
+    ex: [['Bike traffic on one street doubled, but the city total stayed the same.', 'So riders moved from other routes.']],
+    trap: 'A choice that sounds smart but needs one extra assumption.', tip: 'If you have to say "probably also," it is too far.' },
+  { t: 'Strong words are usually wrong', r: 'Always, never, only, completely and proves rarely follow from a short text. Hedged words like may, suggests and partly usually do.',
+    ex: [['The lake did not freeze in the two warmest winters.', 'Inference: freezing depends partly on temperature. Not "the lake will never freeze again."']],
+    trap: 'Extreme words that make a true trend sound like a law.', tip: 'Circle any absolute word in a choice and test it against the text.' }
+]},
+'Transitions': { intro: 'Transition questions ask for the word that names the relationship between two sentences.', rules: [
+  { t: 'Name the relationship first', r: 'Before looking at the choices, decide how the second sentence relates to the first. Cause to result (therefore, thus, as a result, consequently). Contrast (however, by contrast, nevertheless). Addition (moreover, additionally). Example (for example). Sequence (next, then). Restatement (in other words). Purpose (to this end).',
+    ex: [['No effect in trial 1. ______ the dose was doubled.', 'Cause and result: therefore.'], ['Mercury is closest to the Sun. ______ Venus is hotter.', 'Unexpected: however.']],
+    trap: 'Two choices from the same category. They cannot both be right, so if both fit, you named the wrong relationship.', tip: 'Say the relationship in your own words before reading the choices.' },
+  { t: 'The small, tricky ones', r: '"To this end" means to reach that goal. "That said" adds a limit. "Rather" corrects a wrong idea ("not X. Rather, Y"). "Even so" means despite that. "In other words" restates. "Alternatively" offers a second option. Recent tests lean on these.',
+    ex: [['The city wants to halve emissions. ______ it is buying electric buses.', 'To this end.'], ['Exercise and sleep are linked. ______ the study cannot prove cause.', 'That said.']],
+    trap: 'A cause word placed where the second sentence only limits the first.', tip: 'Ask whether the second sentence agrees, pushes back, or adds a limit.' }
+]},
+'Rhetorical synthesis (notes)': { intro: 'Rhetorical synthesis gives bullet notes and a goal. The right choice achieves the goal, using only the notes.', rules: [
+  { t: 'Only the goal matters', r: 'Read the goal first and ignore everything else. Every choice is usually true. The right one does exactly what the goal says: emphasize a difference, explain a cause, introduce to a new audience, present both studies.',
+    ex: [['Goal: emphasize when most of the wall was built.', 'Only the choice with the Ming dynasty dates works. The length is true but beside the point.']],
+    trap: 'The most interesting or longest fact, which answers a different goal.', tip: 'Underline the goal\u2019s verb and object, like "contrast heights." Then find the choice that does both.' },
+  { t: 'Every part of the goal', r: 'If the goal says compare, the choice needs both sides. If it says both studies, it needs both. If the audience is unfamiliar, the choice must say what the thing is.',
+    ex: [['Goal: introduce CRISPR to someone new.', 'The choice that defines CRISPR wins over the Nobel Prize fact.']],
+    trap: 'A choice that covers half the goal.', tip: 'Count the parts of the goal and check each one.' }
+]},
+'Algebra': { intro: 'Algebra on the SAT is linear: equations, inequalities, systems and linear models. Speed comes from knowing the patterns.', rules: [
+  { t: 'Solve for what they ask', r: 'Often you do not need x. If 3x + 7 = 25 and they ask for 6x, get 3x = 18 and double it. Read the last line of the question twice.',
+    ex: [['3x + 7 = 25. Find 6x.', '3x = 18, so 6x = 36.']],
+    trap: 'The value of x, offered as a choice when they asked for something else.', tip: 'Circle exactly what is asked before solving.' },
+  { t: 'Systems: one, none or infinitely many', r: 'Two lines with different slopes cross once. Same slope and different intercepts: no solution (parallel). Same slope and same intercept: infinitely many (the same line). Scale one equation to match the other and compare.',
+    ex: [['2x + 3y = 7 and 4x + ky = 10.', 'Double the first: 4x + 6y = 14. Parallel when k = 6, and 10 \u2260 14, so no solution.']],
+    trap: 'Matching only the y coefficient without scaling the whole equation.', tip: 'Make the x terms match, then compare the rest.' },
+  { t: 'Linear models', r: 'In y = mx + b, m is the rate (per hour, per text) and b is the starting amount. Two data points give the rate: change in output over change in input.',
+    ex: [['3 hours cost $115 and 5 hours cost $175.', 'Rate = 60 \u00f7 2 = $30 an hour. Fee = 115 \u2212 90 = $25.']],
+    trap: 'Reporting the rate when they asked for the fee, or the other way around.', tip: 'Label m and b in words before answering.' },
+  { t: 'Inequalities flip with negatives', r: 'Multiplying or dividing both sides by a negative number flips the inequality sign.',
+    ex: [['\u22123x > 15', 'x < \u22125.']],
+    trap: 'The unflipped answer is always one of the choices.', tip: 'Every time you divide by a negative, flip the sign right away.' }
+]},
+'Advanced math': { intro: 'Advanced math covers quadratics, exponentials, polynomials, functions and radicals.', rules: [
+  { t: 'Quadratics: zeros, vertex, discriminant', r: 'Factor to find the zeros. The vertex is at x = \u2212b/(2a), and in a(x \u2212 h)\u00b2 + k the vertex is (h, k). The discriminant b\u00b2 \u2212 4ac decides the number of real solutions: positive gives two, zero gives one, negative gives none. The sum of the solutions is \u2212b/a.',
+    ex: [['x\u00b2 \u2212 kx + 9 = 0 has one solution.', 'k\u00b2 \u2212 36 = 0, so k = 6.'], ['h(t) = \u221216t\u00b2 + 64t + 5', 'Vertex at t = 2, max height 69.']],
+    trap: 'Giving the x value of the vertex when they asked for the maximum value.', tip: 'Decide first whether they want an input (when) or an output (how high).' },
+  { t: 'Exponential models', r: 'In a(b)\u1d57, a is the start and b is the growth factor. b = 1.05 means grows 5% each period. b = 0.85 means keeps 85%, which is losing 15%. "Doubles every 3 hours" means 2 raised to t/3.',
+    ex: [['V = 24,000(0.85)\u1d57', 'The car keeps 85% of its value each year.']],
+    trap: 'Reading 0.85 as an 85% loss.', tip: 'Subtract b from 1 to get the percent lost.' },
+  { t: 'Factors and remainders', r: 'If (x \u2212 c) is a factor of p(x), then p(c) = 0. So if (x + 3) is a factor, plug in x = \u22123 and set the result to 0.',
+    ex: [['(x + 3) is a factor of 2x\u00b3 + 5x\u00b2 + kx \u2212 6.', 'p(\u22123) = 0 gives k = \u22125.']],
+    trap: 'Plugging in +3 instead of \u22123.', tip: 'Set the factor equal to zero to get the number to plug in.' },
+  { t: 'Check radical answers', r: 'Squaring both sides can create answers that do not work in the original equation. Always plug back in.',
+    ex: [['\u221a(x + 7) = x \u2212 5', 'Squaring gives 2 and 9. Only 9 works, since \u221a9 \u2260 \u22123.']],
+    trap: 'The choice listing both solutions.', tip: 'A square root is never negative, so the right side must be zero or more.' }
+]},
+'Problem solving and data': { intro: 'Ratios, percents, rates, probability and statistics. Most misses here come from the wrong base or the wrong unit.', rules: [
+  { t: 'Percent of what', r: 'A percent change is always of the original. After a 20% discount you pay 80%, so original = sale price \u00f7 0.8. Two changes in a row multiply: up 20% then down 20% is 1.2 \u00d7 0.8 = 0.96.',
+    ex: [['$40 after a 20% discount.', 'Original = 40 \u00f7 0.8 = $50.']],
+    trap: 'Adding 20% of the sale price instead of dividing.', tip: 'Write the multiplier (0.8, 1.05) before computing.' },
+  { t: 'Means through sums', r: 'Mean \u00d7 count = sum. To find a missing value, compare the sums before and after.',
+    ex: [['5 numbers average 12, then 6 numbers average 14.', 'Sums are 60 and 84, so the new number is 24.']],
+    trap: 'Reporting the change in the mean.', tip: 'Turn every mean into a sum first.' },
+  { t: 'Sample and margin of error', r: 'A random sample supports a conclusion only about the population it was drawn from. A margin of error gives a likely range (estimate \u00b1 margin), never an exact value.',
+    ex: [['56% with a margin of error of 4.', 'The true share is likely between 52% and 60%.']],
+    trap: '"Exactly" or "definitely" in a choice.', tip: 'A choice that claims certainty from a sample is wrong.' }
+]},
+'Geometry and trig': { intro: 'Right triangles, circles, similar figures and area or volume. Most questions are one or two formulas away from the answer.', rules: [
+  { t: 'Right triangles and trig', r: 'Know the 3-4-5 and 5-12-13 triples and their multiples. SOH CAH TOA: sin = opposite/hypotenuse, cos = adjacent/hypotenuse, tan = opposite/adjacent. For the two acute angles of a right triangle, sin of one equals cos of the other.',
+    ex: [['sin A = 3/5 in right triangle ABC.', 'cos B = 3/5, since A and B are complementary.']],
+    trap: 'Using the hypotenuse in tan.', tip: 'Sketch and label the triangle, even when it is small.' },
+  { t: 'Circles', r: 'Area = \u03c0r\u00b2, circumference = 2\u03c0r, arc = (angle/360) \u00d7 2\u03c0r. In (x \u2212 h)\u00b2 + (y \u2212 k)\u00b2 = r\u00b2 the center is (h, k), with the signs flipped. Complete the square when the equation is expanded.',
+    ex: [['x\u00b2 + y\u00b2 \u2212 6x + 8y = 0', '(x \u2212 3)\u00b2 + (y + 4)\u00b2 = 25, so the radius is 5.']],
+    trap: 'Giving r\u00b2 as the radius, or forgetting the sign flip on the center.', tip: 'Write the equation as h, k and r\u00b2 before answering.' },
+  { t: 'Scaling', r: 'If lengths scale by k, areas scale by k\u00b2 and volumes by k\u00b3.',
+    ex: [['Sides 4 and 10, small area 12.', 'k = 2.5, area \u00d7 6.25 = 75.']],
+    trap: 'Scaling area by k instead of k\u00b2.', tip: 'Ask whether the question is about length, area or volume.' }
+]}
+};
